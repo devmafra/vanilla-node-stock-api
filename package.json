@@ -1,0 +1,18 @@
+{
+  "name": "minha_primeira_api",
+  "version": "1.0.0",
+  "description": "API desenvolvida no curso de JavaScript",
+  "license": "ISC",
+  "author": "Davi Mafra",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch ."
+  },
+  "dependencies": {
+    "body": "^5.1.0"
+  },
+  "devDependencies": {},
+  "keywords": []
+}
